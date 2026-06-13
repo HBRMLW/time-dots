@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.time-dots"
+          path="/org/gnome/shell/extensions/time-dots/">
+    <key name="full-day" type="b">
+      <default>false</default>
+      <summary>Track full 24-hour day</summary>
+    </key>
+    <key name="wake-hour" type="i">
+      <default>7</default>
+      <range min="0" max="23"/>
+      <summary>Wake hour</summary>
+    </key>
+    <key name="wake-minute" type="i">
+      <default>0</default>
+      <range min="0" max="59"/>
+      <summary>Wake minute</summary>
+    </key>
+    <key name="sleep-hour" type="i">
+      <default>23</default>
+      <range min="0" max="23"/>
+      <summary>Sleep hour</summary>
+    </key>
+    <key name="sleep-minute" type="i">
+      <default>0</default>
+      <range min="0" max="59"/>
+      <summary>Sleep minute</summary>
+    </key>
+  </schema>
+</schemalist>

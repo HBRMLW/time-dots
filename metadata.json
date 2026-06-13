@@ -1,0 +1,9 @@
+{
+  "uuid": "time-dots@local",
+  "name": "Time Dots",
+  "description": "A grid of dots that fills as your waking day passes. A reminder that time is finite.",
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "settings-schema": "org.gnome.shell.extensions.time-dots",
+  "gettext-domain": "time-dots",
+  "version": 1
+}

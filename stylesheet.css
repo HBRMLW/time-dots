@@ -1,0 +1,49 @@
+.time-dots-panel-label {
+    font-weight: bold;
+    padding: 0 4px;
+}
+
+.time-dots-header {
+    padding: 6px 8px 2px 8px;
+    min-width: 260px;
+}
+
+.time-dots-title {
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.time-dots-header-percent {
+    font-size: 22px;
+    font-weight: 400;
+    color: #ffffff;
+}
+
+.time-dots-grid {
+    padding: 10px 8px;
+    spacing: 12px;
+}
+
+.time-dots-row {
+    spacing: 14px;
+    padding: 6px 0;
+}
+
+.time-dot {
+    border-radius: 50px;
+}
+
+.time-dot-filled {
+    background-color: #ffffff;
+}
+
+.time-dot-empty {
+    background-color: rgba(255, 255, 255, 0.28);
+}
+
+.time-dots-status {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.6);
+    padding-bottom: 4px;
+}
